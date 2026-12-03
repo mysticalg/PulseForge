@@ -221,3 +221,5 @@ No strategy, random forest, gradient-boosted model, or app can guarantee a profi
 For production latency, the desktop app should remain the control plane while a supervised worker runs near London/Frankfurt RPC and routing infrastructure. A home Windows connection cannot be the fastest market participant.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
