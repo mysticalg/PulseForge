@@ -219,3 +219,5 @@ No strategy, random forest, gradient-boosted model, or app can guarantee a profi
 - `src-tauri/src/lib.rs` — narrow Tauri command surface; no arbitrary sign/export command exists.
 
 For production latency, the desktop app should remain the control plane while a supervised worker runs near London/Frankfurt RPC and routing infrastructure. A home Windows connection cannot be the fastest market participant.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
